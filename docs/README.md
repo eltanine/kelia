@@ -23,11 +23,12 @@
 - **Связи и обзор.** [Быстрый доступ и поиск](modules/quick.md) · [Граф](modules/graph.md) · [Статистика](modules/statistics.md)
 - **Мои данные.** [Резервная копия и восстановление](start/backup.md) · [Передать материалы](start/transfer.md) · [Конфиденциальность](../PRIVACY.md)
 - **Справочник.** [Настройки и обучение](reference/settings.md) · [Клавиши](reference/shortcuts.md) · [Форматы файлов](reference/formats.md)
-- **Помощь.** [Частые затруднения](troubleshooting/help.md) · [Как задать вопрос в GitHub Issues](../SUPPORT.md)
+- **Помощь.** [Частые затруднения](troubleshooting/help.md) · [Сообщить об ошибке](https://github.com/eltanine/kelia/issues/new?template=bug.yml) · [Задать вопрос](https://github.com/eltanine/kelia/issues/new?template=question.yml)
+- **Предложения.** [Обсудить идеи и проголосовать](https://github.com/eltanine/kelia/discussions/categories/ideas) · [Предложить свою](https://github.com/eltanine/kelia/discussions/new?category=ideas)
 - **Telegram.** [Сообщить об ошибке](https://t.me/keliacommunity/8) · [Оставить отзыв](https://t.me/keliacommunity/16)
 
 ## О выпуске
 
 [История версий](../CHANGELOG.md) · [Готовые возможности](../ROADMAP.md) · [Источники и благодарности](../CREDITS.md) · [На главную](../README.md)
 
-Для чтения без интернета скачайте [HTML с поиском](https://github.com/eltanine/kelia/releases/download/v0.1.0/Kelia_0.1.0_RU.html) или [PDF для печати](https://github.com/eltanine/kelia/releases/download/v0.1.0/Kelia_0.1.0_RU.pdf). В HTML клавиша **/** открывает поиск. В PDF можно пользоваться оглавлением, закладками и поиском программы для чтения.
+Для чтения без интернета скачайте [HTML с поиском](https://github.com/eltanine/kelia-site/raw/refs/heads/main/guide/downloads/Kelia_0.1.0_RU.html) или [PDF для печати](https://github.com/eltanine/kelia-site/raw/refs/heads/main/guide/downloads/Kelia_0.1.0_RU.pdf). В HTML клавиша **/** открывает поиск. В PDF можно пользоваться оглавлением, закладками и поиском программы для чтения.

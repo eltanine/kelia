@@ -1,48 +1,35 @@
 name: Сообщить об ошибке
-description: Что вы нажали и что произошло
+description: Что-то перестало работать или результат отличается от ожидаемого.
 title: "[Ошибка] "
+labels: [bug]
 body:
   - type: markdown
     attributes:
       value: |
-        **Это публичная страница.** Замените имена и примеры вымышленными.
-        Оставьте у себя личные записи, архивы, пути к файлам и снимки экрана с чужими данными.
-        Перед отправкой поищите похожую тему на вкладке Issues.
-        Если вам удобнее Telegram, [сообщите об ошибке в ветке «Ошибки и проблемы»](https://t.me/keliacommunity/8). Достаточно одного сообщения.
+        [Проверьте, сообщал ли кто-то о похожей ошибке](https://github.com/eltanine/kelia/issues?q=is%3Aissue%20label%3Abug). Если да, можно дополнить то обращение.
+
+        **Сообщение увидят все.** Замените имена и названия файлов вымышленными. Не прикладывайте личные заметки и архив хранилища.
+        Если вы уже написали [в Telegram](https://t.me/keliacommunity/8), дублировать сообщение не нужно.
   - type: input
     id: version
     attributes:
-      label: Версия Кельи и Windows
-      description: Посмотрите версию внизу настроек Кельи. Команда winver покажет версию Windows.
-      placeholder: 0.1.0, Windows 11
+      label: Версии Кельи и Windows
+      description: Версия Кельи указана внизу настроек. Чтобы узнать версию Windows, нажмите Win + R, введите winver и нажмите Enter.
+      placeholder: Келья 0.1.0, Windows 11
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: Как повторить ошибку
-      description: Перечислите действия по порядку. Используйте вымышленные имена и документы.
-      placeholder: Открыл «Заметки», выбрал «Создать», затем «Импорт документов…» и указал файл «Пример.docx».
+      label: Что вы делали перед ошибкой?
+      description: Если есть риск потерять данные, не пытайтесь повторить сбой.
+      placeholder: В «Заметках» выбрал «Создать → Импорт документов…», открыл «Пример.docx» и включил распознавание библейских ссылок.
     validations:
       required: true
   - type: textarea
-    id: expected
+    id: result
     attributes:
-      label: Чего вы ожидали
-      description: Опишите, что должно было появиться после последнего шага.
+      label: Что произошло и чего вы ожидали?
+      placeholder: В заметке адрес Мф 5:3 остался обычным текстом. Ожидал, что по нему можно будет открыть стих.
     validations:
       required: true
-  - type: textarea
-    id: observed
-    attributes:
-      label: Что произошло
-      description: Своими словами передайте смысл ошибки. Удалите имена, пути к файлам и содержимое записей.
-    validations:
-      required: true
-  - type: input
-    id: repeat
-    attributes:
-      label: Как часто это бывает
-      description: Если уже проверяли, напишите, помог ли повторный запуск. Не повторяйте действие, если можете потерять данные.
-    validations:
-      required: false

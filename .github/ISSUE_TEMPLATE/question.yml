@@ -1,24 +1,25 @@
 name: Задать вопрос
-description: Как найти команду или выполнить действие
+description: Непонятно, где найти настройку или как пользоваться функцией.
 title: "[Вопрос] "
+labels: [question]
 body:
   - type: markdown
     attributes:
       value: |
-        **Это публичная страница.** Замените имена и примеры вымышленными.
-        Оставьте у себя личные записи, архивы, пути к файлам и снимки экрана с чужими данными.
-        Перед отправкой поищите похожую тему на вкладке Issues.
+        Загляните в [руководство](https://github.com/eltanine/kelia/blob/main/docs/README.md) или [ответы на вопросы](https://github.com/eltanine/kelia/issues?q=is%3Aissue%20label%3Aquestion).
+
+        **Ваш вопрос будет виден всем.** Для примера подойдут вымышленные имена. Личные записи и архивы прикладывать не нужно.
   - type: textarea
     id: question
     attributes:
-      label: Что хотите узнать
-      description: Укажите раздел Кельи и опишите задачу.
+      label: С чем нужна помощь?
+      placeholder: Как открыть главу Писания рядом с заметкой, чтобы не прерывать работу над конспектом?
     validations:
       required: true
   - type: textarea
     id: attempt
     attributes:
-      label: Что вы уже попробовали
-      description: Напишите, где искали нужную команду и что увидели.
+      label: Что вы уже пробовали?
+      placeholder: Нажимаю на ссылку, и глава открывается на месте заметки.
     validations:
       required: false

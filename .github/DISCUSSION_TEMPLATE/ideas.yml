@@ -1,0 +1,21 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [Посмотрите, что уже предложили](https://github.com/eltanine/kelia/discussions/categories/ideas). Если идея знакомая, проголосуйте за неё или добавьте свой пример в комментариях.
+
+        Обсуждение открыто для всех. Личные записи и архивы хранилища оставьте у себя.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Что вы предлагаете?
+      placeholder: Хочу видеть на полке, в каких книгах у меня остались пометки.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Когда это пригодится?
+      placeholder: Готовлюсь к занятию. Помню, что отметил нужный абзац, но не помню, в какой книге. Сейчас приходится открывать их по очереди.
+    validations:
+      required: false

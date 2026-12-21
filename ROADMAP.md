@@ -17,6 +17,6 @@
 | Посмотреть, как прошла неделя | [Статистика](docs/modules/statistics.md) |
 | Перенести всю папку или отправить часть записей | [Копии](docs/start/backup.md) и [передача](docs/start/transfer.md) |
 
-Что стоит улучшить в первую очередь? [Оставьте отзыв в Telegram](https://t.me/keliacommunity/16) или [предложите изменение на GitHub](SUPPORT.md).
+Чего вам здесь не хватает? [Предложите идею или поддержите чужую](https://github.com/eltanine/kelia/discussions/categories/ideas). Впечатлениями о бете можно [поделиться в Telegram](https://t.me/keliacommunity/16).
 
 [История версий](CHANGELOG.md)

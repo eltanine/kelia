@@ -7,32 +7,23 @@
 
 # Келья
 
-Читайте Писание с православными толкованиями и ведите конспект рядом с текстом главы.<br>
-Записи и книги хранятся на вашем компьютере.
+Читайте Писание с православными толкованиями и ведите конспект рядом с открытой главой.<br>
+Из заметки можно вернуться к стиху, статье словаря или абзацу книги.
 
-<a href="https://github.com/eltanine/kelia/releases/download/v0.1.0/Kelia_0.1.0_x64-setup.exe"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/download-on-dark.svg">
-  <img src="docs/images/download-on-light.svg" width="246" height="48" alt="Скачать для Windows">
-</picture></a>
+**Готовим первую бету для Windows x64**<br>
+Чтобы узнать о выходе, выберите **Watch → Custom → Releases** на этой странице.
 
-Бета 0.1.0 · Windows x64 · 168 МБ<br>
-[Условия использования](LICENSE.txt)
-
-[Сайт](https://eltanine.github.io/kelia-site/) · [Справка](docs/README.md) · [Релизы](CHANGELOG.md) · [Telegram](https://t.me/keliacommunity)
+[Руководство](docs/README.md) · [Идеи](https://github.com/eltanine/kelia/discussions/categories/ideas) · [Telegram](https://t.me/keliacommunity)
 
 </div>
 
 ![В конспекте «Заповеди блаженства» слева стоит ссылка на Мф 5:9. Справа открыт тот же стих в Евангелии от Матфея.](docs/images/verse.webp)
 
-## Первый запуск
+## С чего начать
 
-1. Скачайте [установщик 0.1.0](https://github.com/eltanine/kelia/releases/download/v0.1.0/Kelia_0.1.0_x64-setup.exe). У него пока нет цифровой подписи. Перед запуском [сверьте файл](docs/start/install.md) с [контрольной суммой](https://github.com/eltanine/kelia/releases/download/v0.1.0/SHA256SUMS.txt).
-2. Запустите установщик. Откройте Келью и выберите пустую папку для записей. Для старых конспектов Word и Markdown в разделе «Заметки» выберите **Создать → Импорт документов…**.
-3. Откройте «Писание», выберите стих и нажмите **Создать заметку**. В конспекте останется ссылка. Нажмите на неё правой кнопкой мыши и выберите [«Открыть справа»](docs/modules/quick.md). Глава появится рядом, как на снимке выше.
+На снимке слева открыт конспект по Нагорной проповеди. Справа — стих, на который ссылается автор. Чтобы читать так же, нажмите на ссылку в заметке правой кнопкой мыши и выберите [«Открыть справа»](docs/modules/quick.md).
 
-Если вы уже пользовались тестовой сборкой, сначала [сохраните резервную копию](docs/start/backup.md). Перед переходом с 0.1.2 прочитайте [примечания к бете](releases/0.1.0.md).
-
-## Как можно работать в Келье
+Келья хранит ваши записи и книги на компьютере. Для первых записей [выберите пустую папку](docs/start/install.md). Если у вас уже есть документы Word или Markdown, их можно [импортировать вместе с папками](docs/modules/import.md).
 
 <details>
 <summary><strong>Разобраться в стихе с помощью толкования</strong></summary>
@@ -80,9 +71,9 @@
 
 ## Руководство
 
-[Все разделы](docs/README.md) · [Скачать HTML с поиском](https://github.com/eltanine/kelia/releases/download/v0.1.0/Kelia_0.1.0_RU.html) · [Скачать PDF для печати](https://github.com/eltanine/kelia/releases/download/v0.1.0/Kelia_0.1.0_RU.pdf)
+[Все разделы](docs/README.md) · [Скачать HTML с поиском](https://github.com/eltanine/kelia-site/raw/refs/heads/main/guide/downloads/Kelia_0.1.0_RU.html) · [Скачать PDF для печати](https://github.com/eltanine/kelia-site/raw/refs/heads/main/guide/downloads/Kelia_0.1.0_RU.pdf)
 
-Оба файла открываются без интернета. Внутри 34 статьи со снимками экрана.
+Оба файла открываются без интернета. В руководстве 34 статьи со снимками экрана.
 
 - [Сохранить первую мысль о стихе](docs/guides/first.md)
 - [Импортировать архив проповедей из Word](docs/guides/archive.md)
@@ -90,22 +81,21 @@
 - [Перенести записи на другой компьютер](docs/guides/move.md)
 - [Найти нужную настройку](docs/reference/settings.md) или [разобраться с ошибкой](docs/troubleshooting/help.md)
 
-## Вопросы и отзывы
+## Вопросы, ошибки и идеи
 
-В [общине Кельи](https://t.me/keliacommunity) есть отдельные ветки, где можно [сообщить об ошибке](https://t.me/keliacommunity/8) или [оставить отзыв](https://t.me/keliacommunity/16).
+| Что вы хотите сделать | Куда написать |
+| --- | --- |
+| Разобраться, как пользоваться Кельей | [Задать вопрос](https://github.com/eltanine/kelia/issues/new?template=question.yml) |
+| Рассказать о сбое | [Сообщить об ошибке](https://github.com/eltanine/kelia/issues/new?template=bug.yml) или [написать в Telegram](https://t.me/keliacommunity/8) |
+| Предложить улучшение | [Обсудить идеи и проголосовать](https://github.com/eltanine/kelia/discussions/categories/ideas) или [добавить свою](https://github.com/eltanine/kelia/discussions/new?category=ideas) |
+| Поделиться впечатлениями | [Оставить отзыв в Telegram](https://t.me/keliacommunity/16) |
 
-На GitHub сначала [проверьте, обсуждали ли уже ваш вопрос](https://github.com/eltanine/kelia/issues). Если подходящей темы нет, выберите форму.
-
-[Сообщить об ошибке](https://github.com/eltanine/kelia/issues/new?template=bug.yml) · [Задать вопрос](https://github.com/eltanine/kelia/issues/new?template=question.yml) · [Предложить улучшение](https://github.com/eltanine/kelia/issues/new?template=idea.yml)
-
-Сообщения видны другим людям. Скройте имена и личные записи на снимках. Архив хранилища оставьте у себя. [Пример сообщения об ошибке](SUPPORT.md)
-
----
-
-Здесь публикуются [выпуски Кельи](https://github.com/eltanine/kelia/releases) и документация. Исходный код приложения закрыт.
+Сообщения видны всем. Скройте личные данные на снимках и не прикладывайте архив хранилища. [Пример сообщения об ошибке](SUPPORT.md)
 
 ## Материалы репозитория
 
-Условия [приложения Келья 0.1.0](LICENSE.txt) относятся к программе. Руководство можно скачивать, распечатывать и показывать на занятиях и в работе. При показе укажите источник. Для публикации копии руководства или использования логотипа в другом проекте нужно согласие автора, кроме случаев, предусмотренных законом или отдельной лицензией. Сохраняются права по [условиям GitHub](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) и [лицензиям сторонних материалов](notices/).
+Здесь публикуются [выпуски Кельи](https://github.com/eltanine/kelia/releases) и документация. Исходный код приложения закрыт.
+
+[Условия использования Кельи 0.1.0](LICENSE.txt) относятся к программе. Руководство можно скачивать, распечатывать и показывать на занятиях и в работе. При показе укажите источник. Для публикации копии руководства или использования логотипа в другом проекте нужно согласие автора, кроме случаев, предусмотренных законом или отдельной лицензией. Сохраняются права по [условиям GitHub](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) и [лицензиям сторонних материалов](notices/).
 
 [Возможности беты](ROADMAP.md) · [Конфиденциальность](PRIVACY.md) · [Источники и благодарности](CREDITS.md) · [Лицензии и уведомления](notices/)
