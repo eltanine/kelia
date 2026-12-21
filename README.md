@@ -10,8 +10,15 @@
 Читайте Писание с православными толкованиями и ведите конспект рядом с открытой главой.<br>
 Из заметки можно вернуться к стиху, статье словаря или абзацу книги.
 
-**Готовим первую бету для Windows x64**<br>
-Чтобы узнать о выходе, выберите **Watch → Custom → Releases** на этой странице.
+<a href="https://github.com/eltanine/kelia/releases/download/v0.1.0/Kelia_0.1.0_x64-setup.exe"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/download-on-dark.svg">
+  <img src="docs/images/download-on-light.svg" width="246" height="48" alt="Скачать для Windows">
+</picture></a>
+
+Бета 0.1.0 · Windows x64 · 168 МБ<br>
+[Условия использования](LICENSE.txt)
+
+[Сайт Кельи](https://eltanine.github.io/kelia-site/) · [Установка и первый запуск](docs/start/install.md)
 
 [Руководство](docs/README.md) · [Идеи](https://github.com/eltanine/kelia/discussions/categories/ideas) · [Telegram](https://t.me/keliacommunity)
 
