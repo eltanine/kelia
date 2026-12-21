@@ -1,0 +1,31 @@
+name: Предложить улучшение
+description: Как сделать привычную работу удобнее
+title: "[Идея] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Это публичная страница.** Замените имена и примеры вымышленными.
+        Оставьте у себя личные записи, архивы, пути к файлам и снимки экрана с чужими данными.
+        Перед отправкой поищите похожую тему на вкладке Issues.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Что вы хотите сделать
+      description: Например, передать конспект участникам встречи.
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: На каком шаге возникло неудобство
+      description: Что приходится делать сейчас?
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Что помогло бы
+      description: Если есть идея, расскажите, как вы представляете результат.
+    validations:
+      required: false

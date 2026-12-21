@@ -1,0 +1,37 @@
+# В корне публикуем только перечисленные документы и каталоги.
+/*
+!/.gitignore
+!/.gitattributes
+!/.github/
+!/docs/
+!/notices/
+!/releases/
+!/CHANGELOG.md
+!/CREDITS.md
+!/PRIVACY.md
+!/README.md
+!/LICENSE.txt
+!/ROADMAP.md
+!/SUPPORT.md
+
+# Файлы выпусков загружаются отдельно в GitHub Releases.
+*.exe
+*.msi
+*.zip
+SHA256SUMS.txt
+Verification.*
+.env*
+*.log
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+*.bak
+*.key
+*.pfx
+*.pem
+*.map
+*.tmp
+.git/

@@ -1,0 +1,7 @@
+contact_links:
+  - name: Сообщить об ошибке в Telegram
+    url: https://t.me/keliacommunity/8
+    about: Опишите, что вы делали перед сбоем. Не прикладывайте личные записи.
+  - name: Оставить отзыв в Telegram
+    url: https://t.me/keliacommunity/16
+    about: Расскажите, что в Келье вам пригодилось и что было неудобно.

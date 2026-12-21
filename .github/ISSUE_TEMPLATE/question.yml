@@ -1,0 +1,24 @@
+name: Задать вопрос
+description: Как найти команду или выполнить действие
+title: "[Вопрос] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Это публичная страница.** Замените имена и примеры вымышленными.
+        Оставьте у себя личные записи, архивы, пути к файлам и снимки экрана с чужими данными.
+        Перед отправкой поищите похожую тему на вкладке Issues.
+  - type: textarea
+    id: question
+    attributes:
+      label: Что хотите узнать
+      description: Укажите раздел Кельи и опишите задачу.
+    validations:
+      required: true
+  - type: textarea
+    id: attempt
+    attributes:
+      label: Что вы уже попробовали
+      description: Напишите, где искали нужную команду и что увидели.
+    validations:
+      required: false
