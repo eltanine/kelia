@@ -1,7 +1,10 @@
 <!-- Lucide Library, ISC, notices/Lucide.txt -->
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c08a2e" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-  <path d="m16 6 4 14"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="8" fill="#0d9488"/>
+  <g transform="translate(7 7) scale(0.75)" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="m16 6 4 14"/>
   <path d="M12 6v14"/>
   <path d="M8 8v12"/>
   <path d="M4 4v16"/>
+  </g>
 </svg>
