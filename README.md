@@ -12,7 +12,7 @@
 
 <a href="https://github.com/eltanine/kelia/releases/download/v0.1.0/Kelia_0.1.0_x64-setup.exe"><img src="docs/images/download-on-light.svg" width="246" height="48" alt="Скачать для Windows"></a>
 
-Бета 0.1.0 · Windows x64 · 168 МБ · бесплатно<br>
+<img alt="beta v0.1.0" src="https://img.shields.io/github/v/tag/eltanine/kelia?label=beta&amp;color=2ea44f"> <img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-0078D6"> <img alt="168 MB" src="https://img.shields.io/badge/size-168%20MB-6b7280"> <img alt="price free" src="https://img.shields.io/badge/price-free-2ea44f"><br>
 [Сайт Кельи](https://eltanine.github.io/kelia-site/) · [Все возможности](https://eltanine.github.io/kelia-site/screens.html) · [Установка и первый запуск](docs/start/install.md)
 
 [Руководство](docs/README.md) · [Идеи](https://github.com/eltanine/kelia/discussions/categories/ideas) · [Telegram](https://t.me/keliacommunity)
