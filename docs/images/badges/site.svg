@@ -1,5 +1,5 @@
 <!-- Авторская плашка Кельи для README -->
-<svg xmlns="http://www.w3.org/2000/svg" width="118" height="28" viewBox="0 0 118 28" role="img" aria-label="Сайт Кельи">
+<svg xmlns="http://www.w3.org/2000/svg" width="105" height="26" viewBox="0 0 105 26" role="img" aria-label="Сайт Кельи">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#26272b"/>
@@ -7,10 +7,9 @@
       <stop offset="1" stop-color="#070708"/>
     </linearGradient>
   </defs>
-  <rect x=".75" y=".75" width="116.5" height="26.5" rx="6.25" fill="url(#bg)" stroke="#ffffff" stroke-opacity=".16" stroke-width="1.5"/>
-  <rect x="0" y="0" width="14" height="14" fill="none"/>
-  <g transform="translate(9 7) scale(0.109375)">
+  <rect x=".75" y=".75" width="103.5" height="24.5" rx="5.25" fill="url(#bg)" stroke="#ffffff" stroke-opacity=".16" stroke-width="1.5"/>
+  <g transform="translate(8 6.5) scale(0.1015625)">
   <path fill="#ffffff" fill-rule="evenodd" d="M24 16H52V44L80 16H112L76 52L104 80L116 108Q84 98 64 114Q44 98 12 108L24 80ZM34 29L76 85Q86 81 96 84L101 96Q80 91 64 103Q48 91 27 96L32 84Q42 81 52 85Z"/>
   </g>
-  <text x="29" y="18.5" fill="#f5f5f6" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="500">Сайт Кельи</text>
+  <text x="26" y="17.3" fill="#f5f5f6" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="500">Сайт Кельи</text>
 </svg>
