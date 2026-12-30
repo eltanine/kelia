@@ -13,9 +13,9 @@
 <a href="https://github.com/eltanine/kelia/releases/download/v0.1.0/Kelia_0.1.0_x64-setup.exe"><img src="docs/images/download-on-light.svg" width="246" height="48" alt="Скачать для Windows"></a>
 
 <img alt="beta v0.1.0" src="https://img.shields.io/github/v/tag/eltanine/kelia?label=beta&amp;color=2ea44f"> <img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-0078D6"> <img alt="168 MB" src="https://img.shields.io/badge/size-168%20MB-6b7280"> <img alt="price free" src="https://img.shields.io/badge/price-free-2ea44f"><br>
-[Сайт Кельи](https://eltanine.github.io/kelia-site/) · [Все возможности](https://eltanine.github.io/kelia-site/screens.html) · [Установка и первый запуск](docs/start/install.md)
+[<img src="docs/images/badges/site.svg" height="32" alt="Сайт Кельи">](https://eltanine.github.io/kelia-site/) [<img src="docs/images/badges/features.svg" height="32" alt="Все возможности">](https://eltanine.github.io/kelia-site/screens.html) [<img src="docs/images/badges/install.svg" height="32" alt="Установка">](docs/start/install.md)
 
-[Руководство](docs/README.md) · [Идеи](https://github.com/eltanine/kelia/discussions/categories/ideas) · [Telegram](https://t.me/keliacommunity)
+[<img src="docs/images/badges/guide.svg" height="32" alt="Руководство">](docs/README.md) [<img src="docs/images/badges/ideas.svg" height="32" alt="Идеи">](https://github.com/eltanine/kelia/discussions/categories/ideas) [<img src="docs/images/badges/telegram.svg" height="32" alt="Telegram">](https://t.me/keliacommunity)
 
 **Разделы Кельи**&nbsp; [Писание](#писание) · [Заметки](#заметки) · [Библиотека](#библиотека) · [Словарь](#словарь) · [Святцы](#святцы) · [Статистика](#статистика) · [Хранилище](#хранилище)
 
