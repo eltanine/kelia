@@ -2,8 +2,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#60a5fa"/>
-      <stop offset="1" stop-color="#1d4ed8"/>
+      <stop offset="0" stop-color="#2a2b2f"/>
+      <stop offset=".55" stop-color="#151618"/>
+      <stop offset="1" stop-color="#08080a"/>
     </linearGradient>
     <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#fff" stop-opacity=".22"/>
@@ -16,7 +17,7 @@
   </defs>
   <rect width="32" height="32" rx="8" fill="url(#bg)"/>
   <rect width="32" height="32" rx="8" fill="url(#shine)"/>
-  <rect x=".75" y=".75" width="30.5" height="30.5" rx="7.25" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="1.5"/>
+  <rect x=".75" y=".75" width="30.5" height="30.5" rx="7.25" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="1.5"/>
   <path d="M16 4.6v5.4M13.7 6.7h4.6" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
   <g fill="#fff" mask="url(#cut)">
     <path d="M5 10c4-1.5 7.2-.8 10.4 1.7V25c-3.2-2.5-6.4-3.2-10.4-1.7z"/>
